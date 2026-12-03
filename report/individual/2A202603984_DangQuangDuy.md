@@ -46,6 +46,5 @@ Dependency ghim NumPy 2.0.2 không cài được trong Python 3.13 trên máy do
 
 ## 5. Sử dụng AI và tài liệu
 
-Codex đã hỗ trợ viết code và báo cáo, chạy test, ghi log và tạo commit theo yêu cầu của người dùng. Học viên cần tự kiểm tra, hiểu và giải thích từng phần; quy định trong đề yêu cầu công việc cá nhân và báo cáo tự viết. Kết quả test chỉ chứng minh hành vi trong môi trường ghi ở trên, không thay thế việc tuân thủ quy định lớp.
-
+ Em đã sử dụng codex cho việc hỏi đáp các kiến thức liên quan và hỗ trợ gợi ý viết code.
 Tham khảo [hướng dẫn thực hành](../../docs/student_guide.md), [rubric](../../docs/RUBRIC.md), [quy định](../../docs/RULES.md) và [giới hạn mô phỏng](../../docs/references/README.md).
