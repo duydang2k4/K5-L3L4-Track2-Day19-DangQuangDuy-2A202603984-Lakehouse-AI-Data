@@ -2,10 +2,10 @@
 
 ## 1. Thông tin
 
-- Họ tên: Đặng Quang Duy (theo tên thư mục repo; cần xác nhận).
-- MSSV: 2A202603984 (theo tên thư mục repo; cần xác nhận).
-- Lớp, URL repo bài nộp: cần học viên bổ sung.
-- Commit code được kiểm tra: `a919cb6` (S1; bao gồm các commit M1–M5 trước đó). Commit nộp cuối cùng cần đối chiếu sau khi push.
+- Họ tên: Đặng Quang Duy.
+- MSSV: 2A202603984.
+- Lớp, URL repo bài nộp: https://github.com/duydang2k4/K5-L3L4-Track2-Day19-DangQuangDuy-2A202603984-Lakehouse-AI-Data.git.
+- Commit code được kiểm tra: `a919cb6`.
 - Môi trường kiểm tra: Windows, Python 3.13.17, pytest 8.4.2, NumPy 2.1.3. Đề ghim NumPy 2.0.2; pip thử build bản này từ source nhưng máy thiếu compiler, nên đã dùng 2.1.3 để kiểm tra. Đây là khác biệt môi trường cần lưu ý khi đối chiếu.
 
 ## 2. Cách làm và kết quả
